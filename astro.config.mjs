@@ -53,18 +53,18 @@ export default defineConfig({
 							label: 'Overview',
 							slug: 'cli',
 						},
-						{ 
-							label: 'Commands', 
+						{
+							label: 'Commands',
 							collapsed: true,
-							autogenerate: { directory: 'cli/commands' } 
+							items: [{ autogenerate: { directory: 'cli/commands' } }],
 						},
 						{ 
 							label: 'Custom Commands', slug: 'cli/custom_commands' 
 						},
-						{ 
-							label: 'Custom Commands Examples', 
+						{
+							label: 'Custom Commands Examples',
 							collapsed: true,
-							autogenerate: { directory: 'cli/custom_commands/examples' } 
+							items: [{ autogenerate: { directory: 'cli/custom_commands/examples' } }],
 						},
 						{ 
 							label: 'Env Variables', slug: 'cli/env_variables' 
@@ -74,7 +74,7 @@ export default defineConfig({
 				{
 					label: 'Reference',
 					collapsed: true,
-					autogenerate: { directory: 'reference' },
+					items: [{ autogenerate: { directory: 'reference' } }],
 				},
                 {
                     label: 'Changelog',
