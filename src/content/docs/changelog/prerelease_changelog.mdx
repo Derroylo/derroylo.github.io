@@ -2,16 +2,36 @@
 title: Changelog for upcoming releases
 ---
 
-## WebDev Tool - Version 0.4.1
+## WebDev Tool - Version 0.4.2
 
 ### Planned release date
 
-TBA
+16.12.2026
 
 ### Features
+- Instead of auto naming the project, it can now be defined via the docker-compose.yml. This prevents naming collisions when using the same folder name for different projects
+- Support for workspace symlinks
+- "Webdev terminal" now also allows to connect to other running services, instead of only the devcontainer
+- As preperation for the next release, this version can now run also under .net core 10, which will be a requirement in the next release
+- Custom commands can now be defined to be able to run only in specific environments
+- Implemented a command to recreate the certificates (including root certificate)
+- Implemented a command to install the root certificate, shows the manual steps if it fails
+- Implemented a better way to handle beta versions parallel to stable versions
+- Better handling of nodejs version switch
+- Various Fixes and Performance Improvements
 
 ### Bugfixes
+- Silent fail when a config of a workspace was invalid
+- The help command now shows also the help for subcommands. For example "webdev tools" would show the same help as for "webdev"
+- Instead of only generating ssl certificates for the *.subdomain.dev.localhost, they are also generated for subdomain.dev.localhost
+- Fixed an syntax error while generating the dynamic.yml
+- Fixed a wrong link to the secrets documentation in the readme.md
+- Added missing SAN in the certificates
 
 ### Internal
 
 ### Breaking changes
+
+### Deprecations
+- The WebInterface will be removed in the next version and replaced with a TUI
+- AllowPreReleases has been removed from the config
